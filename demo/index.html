@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14271f">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Maquette Milazzo Albi. Offre d’ouverture, pizzas à la part, riz crousty tandoori et formules du comptoir.">
+  <title>Milazzo Albi — Pizza à la part &amp; riz crousty</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header frame" id="accueil">
+      <a class="wordmark" href="#accueil" aria-label="Milazzo Albi, accueil">
+        <span>MILAZZO</span>
+        <small><span></span> ALBI <span></span></small>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="#carte">La carte</a>
+        <a href="#crousty">Le Crousty</a>
+      </nav>
+      <a class="direction-link" href="#adresse" aria-label="Nous trouver"><span class="direction-full">Nous trouver</span><span class="direction-short" aria-hidden="true">Accès</span><span class="direction-arrow" aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="contenu">
+      <div class="opening">
+      <section class="hero frame" aria-labelledby="titre">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="marker"></span> Pizzeria &amp; snack à Albi</p>
+          <p class="promo-label">Promo d’ouverture</p>
+          <h1 id="titre">3 pizzas<br><em>fromage.</em></h1>
+          <p class="promo-price"><span>Les trois pour</span> <strong>18&nbsp;€</strong></p>
+          <p class="hero-description">33 cm chacune · Sans boisson</p>
+          <a class="button button-light" href="#carte">Voir la carte <span aria-hidden="true">↘</span></a>
+        </div>
+
+        <figure class="pizza-trio" aria-label="Trois pizzas au fromage, photographies de présentation">
+          <div class="trio-orbit" aria-hidden="true"></div>
+          <div class="trio-pizza trio-left"><img src="assets/photographies/pizza-fond.webp" width="640" height="640" alt="" decoding="async"></div>
+          <div class="trio-pizza trio-right"><img src="assets/photographies/pizza-creme.webp" width="680" height="680" alt="" decoding="async"></div>
+          <div class="trio-pizza trio-lead"><img src="assets/photographies/pizza-four.webp" width="830" height="830" alt="" fetchpriority="high"></div>
+        </figure>
+
+        <div class="hero-foot">
+          <a class="slice-price" href="#carte-crousty"><span>La part du jour</span><strong>2&nbsp;€</strong></a>
+          <a class="prep-link" href="#preparation-pizza">Voir la préparation <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+      </div>
+
+      <section class="prep-section prep-pizza" id="preparation-pizza" data-preparation="pizza" aria-labelledby="titre-pizza">
+        <div class="prep-stage">
+          <div class="prep-layout frame">
+            <div class="prep-copy">
+              <p class="eyebrow"><span class="marker"></span> Base tomate</p>
+              <h2 id="titre-pizza">Pizza <em>fromage.</em></h2>
+              <p>Sauce tomate, mozzarella, emmental et olives. À la part ou entière.</p>
+              <a class="button button-outline" href="#carte-pizzas">Voir les pizzas <span aria-hidden="true">↘</span></a>
+            </div>
+            <div class="prep-visual">
+              <div class="prep-turntable" aria-hidden="true">
+                <div class="prep-ring"></div>
+                <canvas class="prep-frames" data-sheet="assets/sequences/pizza.webp" width="448" height="448"></canvas>
+                <img class="prep-poster" src="assets/sequences/pizza-final.webp" width="448" height="448" alt="" loading="lazy" decoding="async">
+              </div>
+              <p class="prep-caption" aria-hidden="true"><span class="prep-progress"></span><span class="prep-step">À la sortie du four</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="prep-section prep-crousty" id="crousty" data-preparation="crousty" aria-labelledby="titre-crousty">
+        <div class="prep-stage">
+          <div class="prep-layout frame">
+            <div class="prep-copy">
+              <p class="eyebrow"><span class="marker"></span> 500 g · 5 €</p>
+              <h2 id="titre-crousty">Riz <em>Crousty.</em></h2>
+              <p>Riz, poulet tandoori et oignons frits, avec sauce maison et sauce crousty.</p>
+              <a class="button button-outline" href="#carte-crousty">Voir les parts et le Crousty <span aria-hidden="true">↘</span></a>
+            </div>
+            <div class="prep-visual">
+              <div class="prep-turntable" aria-hidden="true">
+                <div class="prep-ring"></div>
+                <canvas class="prep-frames" data-sheet="assets/sequences/crousty.webp" width="448" height="448"></canvas>
+                <img class="prep-poster" src="assets/sequences/crousty-final.webp" width="448" height="448" alt="" loading="lazy" decoding="async">
+              </div>
+              <p class="prep-caption" aria-hidden="true"><span class="prep-progress"></span><span class="prep-step">Prêt à déguster</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="menu-paper">
+        <section class="signature frame" aria-labelledby="titre-signature">
+          <div class="signature-heading">
+            <p class="eyebrow"><span class="marker"></span> La formule signature</p>
+            <h2 id="titre-signature">Le <em>Milazzo.</em></h2>
+          </div>
+          <p>Un riz crousty tandoori, un quart de pizza et une canette.</p>
+          <a href="#carte-formules" class="signature-link" aria-label="Le Milazzo, 10 euros. Voir les formules">10&nbsp;€ <span aria-hidden="true">↘</span></a>
+        </section>
+
+        <section class="menu frame" id="carte" aria-labelledby="titre-carte">
+          <div class="menu-heading">
+            <h2 id="titre-carte">La carte<span>.</span></h2>
+            <p>Les pizzas, les parts, le Crousty et les formules du comptoir.</p>
+          </div>
+          <div class="menu-controls" role="group" aria-label="Catégories de la carte" hidden>
+            <button type="button" aria-pressed="true" aria-controls="carte-pizzas">Pizzas</button>
+            <button type="button" aria-pressed="false" aria-controls="carte-crousty">Parts &amp; Crousty</button>
+            <button type="button" aria-pressed="false" aria-controls="carte-formules">Formules</button>
+            <button type="button" aria-pressed="false" aria-controls="carte-desserts">Lasagnes &amp; desserts</button>
+          </div>
+
+          <div class="menu-panel pizza-menu" id="carte-pizzas" tabindex="-1">
+            <table class="pizza-table">
+              <caption>Base tomate</caption>
+              <colgroup><col><col class="price-column"><col class="price-column"></colgroup>
+              <thead><tr><th scope="col">Pizzas</th><th scope="col">33 cm</th><th scope="col">40 cm</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Fromage <small>Mozzarella, emmental, olives</small></th><td>8&nbsp;€</td><td>12&nbsp;€</td></tr>
+                <tr><th scope="row">Reine <small>Jambon, champignons, mozzarella, olives</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Chorizo <small>Chorizo, poivrons, oignons, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Végétarienne <small>Champignons, poivrons, oignons, olives, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Bolognaise <small>Viande hachée, oignons, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">L’Arménienne <small>Viande hachée, poivrons, oignons, mozzarella, emmental</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">BBQ <small>Viande hachée, oignons, mozzarella, sauce barbecue</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+              </tbody>
+            </table>
+            <table class="pizza-table">
+              <caption>Base crème fraîche</caption>
+              <colgroup><col><col class="price-column"><col class="price-column"></colgroup>
+              <thead><tr><th scope="col">Pizzas</th><th scope="col">33 cm</th><th scope="col">40 cm</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Boisée <small>Poulet, poivrons, mozzarella, sauce maison</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Poulet au curry <small>Poulet au curry, oignons, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Chèvre-miel <small>Chèvre, miel, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Savoyarde <small>Pommes de terre, lardons, reblochon, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">French <small>Viande hachée, oignons, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Kebab <small>Kebab, oignons, mozzarella, emmental</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+                <tr><th scope="row">Saumon <small>Saumon fumé, oignons, citron, mozzarella</small></th><td>12&nbsp;€</td><td>17&nbsp;€</td></tr>
+                <tr><th scope="row">Parmentière <small>Viande hachée, pommes de terre, oignons, mozzarella</small></th><td>10&nbsp;€</td><td>14&nbsp;€</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <section class="menu-panel list-panel" id="carte-crousty" tabindex="-1">
+            <h3>Parts &amp; Crousty</h3>
+            <dl class="menu-list">
+              <div><dt>Riz crousty tandoori</dt><dd class="item-price">5&nbsp;€</dd><dd class="item-detail">500 g. Riz, poulet tandoori, oignons frits, sauce maison et sauce crousty.</dd></div>
+              <div><dt>Part de pizza du jour</dt><dd class="item-price">2&nbsp;€</dd><dd class="item-detail">Selon la sélection du jour.</dd></div>
+              <div><dt>Quart de pizza fromage</dt><dd class="item-price">3&nbsp;€</dd></div>
+              <div><dt>Quart de pizza, autres recettes</dt><dd class="item-price">3,50&nbsp;€</dd><dd class="item-detail">Selon la sélection du jour, hors saumon.</dd></div>
+            </dl>
+          </section>
+
+          <section class="menu-panel list-panel" id="carte-formules" tabindex="-1">
+            <h3>Les formules</h3>
+            <dl class="menu-list">
+              <div><dt>Le Milazzo</dt><dd class="item-price">10&nbsp;€</dd><dd class="item-detail">Un riz crousty tandoori, un quart de pizza et une canette.</dd></div>
+              <div><dt>Le Crousty</dt><dd class="item-price">6,50&nbsp;€</dd><dd class="item-detail">Un riz crousty tandoori de 500 g et une canette.</dd></div>
+              <div><dt>La Demi Fromage</dt><dd class="item-price">6,50&nbsp;€</dd><dd class="item-detail">Une demi-pizza fromage de 40 cm et une canette.</dd></div>
+              <div><dt>La Lasagne</dt><dd class="item-price">12,50&nbsp;€</dd><dd class="item-detail">Une part de lasagnes maison selon disponibilité, un quart de pizza et une canette.</dd></div>
+              <div><dt>La Pause Pizza</dt><dd class="item-price">Dès 4,50&nbsp;€</dd><dd class="item-detail">Un quart de pizza et une canette. Fromage 4,50 €, autres recettes 5 €.</dd></div>
+            </dl>
+          </section>
+
+          <section class="menu-panel list-panel" id="carte-desserts" tabindex="-1">
+            <h3>Lasagnes &amp; desserts</h3>
+            <dl class="menu-list">
+              <div><dt>Lasagnes maison</dt><dd class="item-price">8&nbsp;€</dd><dd class="item-detail">À la part, selon disponibilité.</dd></div>
+              <div><dt>Tiramisu</dt><dd class="item-price">4&nbsp;€</dd></div>
+              <div><dt>Tarte au Daim</dt><dd class="item-price">4&nbsp;€</dd></div>
+            </dl>
+          </section>
+        </section>
+      </div>
+
+      <section class="visit" id="adresse" aria-labelledby="titre-adresse">
+        <div class="visit-inner frame">
+          <figure class="storefront">
+            <img src="assets/devanture-milazzo.webp" width="739" height="624" loading="lazy" decoding="async" alt="La devanture verte de Milazzo, éclairée le soir à l’angle de la rue">
+          </figure>
+          <div class="visit-copy">
+            <p class="eyebrow"><span class="marker"></span> Nous trouver</p>
+            <h2 id="titre-adresse">Au coin<br><em>de la rue.</em></h2>
+            <address>43 rue de la Croix Verte<br>81000 Albi</address>
+            <a class="button button-light" href="https://maps.app.goo.gl/7a8FQ2ZUaHdrGX3n8?g_st=iwb" target="_blank" rel="noopener noreferrer">Itinéraire et horaires <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="frame footer-inner">
+        <a class="wordmark" href="#accueil" aria-label="Milazzo Albi, retour à l’accueil"><span>MILAZZO</span><small><span></span> ALBI <span></span></small></a>
+        <p>Démo de présentation · Photos et séquences culinaires d’illustration</p>
+        <a href="#accueil" class="footer-top">Retour en haut <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+</body>
+</html>
